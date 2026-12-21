@@ -26,3 +26,4 @@ runs/
 slices/
 *.bam
 *.bai
+*_samples.tsv

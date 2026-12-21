@@ -4,8 +4,13 @@ import argparse, csv, os, sys
 ap = argparse.ArgumentParser()
 ap.add_argument("--sex_table", default="/scratch/ehogan/wgs_processing/SNV/results/Vincent_ASD_v2/sample_sex.tsv")
 ap.add_argument("--exclude", action="append", default=[], help="e.g. ULTWGS_0042")
+ap.add_argument("--exclude_file", default="sample_exclusions.tsv",
+                help="TSV with sample_id and cohort columns; Vincent_ASD rows are skipped ('' to disable)")
 ap.add_argument("--out", default="samples.tsv")
 args = ap.parse_args()
+if args.exclude_file and os.path.isfile(args.exclude_file):
+    args.exclude += [r["sample_id"] for r in csv.DictReader(open(args.exclude_file), delimiter="\t")
+                     if r.get("cohort", "Vincent_ASD") == "Vincent_ASD"]
 
 rows, held = [], []
 for r in csv.DictReader(open(args.sex_table), delimiter="\t"):

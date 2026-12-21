@@ -1,0 +1,9 @@
+{
+  "MultiSampleSTRGenotyper.samples_tsv": "/path/to/samples.tsv",
+  "MultiSampleSTRGenotyper.reference_fasta": "/path/to/UltimaSTR/references/Homo_sapiens_assembly38.fasta",
+  "MultiSampleSTRGenotyper.reference_fasta_index": "/path/to/UltimaSTR/references/Homo_sapiens_assembly38.fasta.fai",
+  "MultiSampleSTRGenotyper.variant_catalog_female": "/path/to/UltimaSTR/catalogs/<prefix>.female.json",
+  "MultiSampleSTRGenotyper.variant_catalog_male": "/path/to/UltimaSTR/catalogs/<prefix>.male.json",
+  "MultiSampleSTRGenotyper.threads": 2,
+  "MultiSampleSTRGenotyper.parallel_loci": 4
+}
