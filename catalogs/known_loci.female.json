@@ -1,0 +1,611 @@
+[
+ {
+  "LocusId": "ABCD3",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr1:94418421-94418442",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "AFF2",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chrX:148500631-148500691",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "AFF3",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr2:100104798-100104822",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "AR",
+  "LocusStructure": "(GCA)*",
+  "ReferenceRegion": "chrX:67545316-67545385",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ARX_1",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chrX:25013649-25013697",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ARX_2",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chrX:25013529-25013565",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATN1",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr12:6936716-6936773",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATXN1",
+  "LocusStructure": "(TGC)*",
+  "ReferenceRegion": "chr6:16327633-16327723",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATXN10",
+  "LocusStructure": "(ATTCT)*",
+  "ReferenceRegion": "chr22:45795354-45795424",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATXN2",
+  "LocusStructure": "(GCT)*",
+  "ReferenceRegion": "chr12:111598949-111599018",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATXN3",
+  "LocusStructure": "(CTG)*",
+  "ReferenceRegion": "chr14:92071010-92071040",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ATXN7",
+  "LocusStructure": "(GCA)*(GCC)+",
+  "ReferenceRegion": [
+   "chr3:63912684-63912714",
+   "chr3:63912714-63912726"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "ATXN7",
+   "ATXN7_GCC"
+  ]
+ },
+ {
+  "LocusId": "ATXN8OS",
+  "LocusStructure": "(CTA)*(CTG)*",
+  "ReferenceRegion": [
+   "chr13:70139353-70139383",
+   "chr13:70139383-70139428"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "ATXN8OS_CTA",
+   "ATXN8OS"
+  ]
+ },
+ {
+  "LocusId": "BCLAF3",
+  "LocusStructure": "(CCG)*",
+  "ReferenceRegion": "chrX:19990922-19990973",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "BEAN1",
+  "LocusStructure": "(TAAAA)*",
+  "ReferenceRegion": "chr16:66490398-66490453",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "C9ORF72",
+  "LocusStructure": "(GGCCCC)*",
+  "ReferenceRegion": "chr9:27573528-27573546",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "C11ORF80",
+  "LocusStructure": "(GGC)*",
+  "ReferenceRegion": "chr11:66744819-66744843",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CACNA1A",
+  "LocusStructure": "(CTG)*",
+  "ReferenceRegion": "chr19:13207858-13207897",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CBL",
+  "LocusStructure": "(CGG)*",
+  "ReferenceRegion": "chr11:119206289-119206322",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CNBP",
+  "LocusStructure": "(CAGG)*(CAGA)*(CA)*",
+  "ReferenceRegion": [
+   "chr3:129172576-129172656",
+   "chr3:129172656-129172696",
+   "chr3:129172696-129172732"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "CNBP",
+   "CNBP_CAGA",
+   "CNBP_CA"
+  ]
+ },
+ {
+  "LocusId": "COMP",
+  "LocusStructure": "(GTC)*",
+  "ReferenceRegion": "chr19:18786034-18786049",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CSTB",
+  "LocusStructure": "(CGCGGGGCGGGG)*",
+  "ReferenceRegion": "chr21:43776443-43776479",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CSNK1E",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr22:38317282-38317306",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "DAB1",
+  "LocusStructure": "(AAAAT)*",
+  "ReferenceRegion": "chr1:57367043-57367118",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "DIP2B",
+  "LocusStructure": "(GGC)*",
+  "ReferenceRegion": "chr12:50505001-50505022",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "DMD",
+  "LocusStructure": "(TTC)*",
+  "ReferenceRegion": "chrX:31284557-31284605",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "DMPK",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr19:45770204-45770264",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "EIF4A3",
+  "LocusStructure": "(CCTCGCTGTGCCGCTGCCGA)*",
+  "ReferenceRegion": "chr17:80147059-80147139",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "EP400",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr12:132062548-132062611",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "EP400__12-132062524-132062611-CAG",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr12:132062524-132062611",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "FAM193B",
+  "LocusStructure": "(CGC)*",
+  "ReferenceRegion": "chr5:177554489-177554531",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "FGF14",
+  "LocusStructure": "(AAG)*",
+  "ReferenceRegion": "chr13:102161574-102161724",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "FMR1",
+  "LocusStructure": "(CGG)*",
+  "ReferenceRegion": "chrX:147912050-147912110",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "FOXL2",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chr3:138946020-138946062",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "FRA10AC1",
+  "LocusStructure": "(CCA)*(CCG)*",
+  "ReferenceRegion": [
+   "chr10:93702516-93702522",
+   "chr10:93702522-93702546"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "FRA10AC1_CCA",
+   "FRA10AC1"
+  ]
+ },
+ {
+  "LocusId": "FXN",
+  "LocusStructure": "(A)*(GAA)*",
+  "ReferenceRegion": [
+   "chr9:69037261-69037286",
+   "chr9:69037286-69037304"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "FXN_A",
+   "FXN"
+  ]
+ },
+ {
+  "LocusId": "GIPC1",
+  "LocusStructure": "(CCG)*",
+  "ReferenceRegion": "chr19:14496041-14496074",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "GLS",
+  "LocusStructure": "(GCA)*",
+  "ReferenceRegion": "chr2:190880872-190880920",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "HOXA13_1",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chr7:27199924-27199966",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "HOXA13_2",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chr7:27199825-27199861",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "HOXA13_3",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chr7:27199678-27199732",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "HOXD13",
+  "LocusStructure": "(GCG)*",
+  "ReferenceRegion": "chr2:176093058-176093103",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "HTT",
+  "LocusStructure": "(CAG)*CAACAG(CCG)*",
+  "ReferenceRegion": [
+   "chr4:3074876-3074933",
+   "chr4:3074939-3074966"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "HTT",
+   "HTT_CCG"
+  ]
+ },
+ {
+  "LocusId": "JPH3",
+  "LocusStructure": "(CTG)*",
+  "ReferenceRegion": "chr16:87604287-87604329",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "NUTM2B-AS1",
+  "LocusStructure": "(GGC)*",
+  "ReferenceRegion": "chr10:79826383-79826404",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "LRP12",
+  "LocusStructure": "(CGC)*",
+  "ReferenceRegion": "chr8:104588970-104588997",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "MARCHF6",
+  "LocusStructure": "(ATTTT)*",
+  "ReferenceRegion": "chr5:10356346-10356411",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "NAXE",
+  "LocusStructure": "(GGGCC)*",
+  "ReferenceRegion": "chr1:156591765-156591780",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "NIPA1",
+  "LocusStructure": "(GCG)*",
+  "ReferenceRegion": "chr15:22786677-22786701",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "NOP56",
+  "LocusStructure": "(GGCCTG)*(CGCCTG)*",
+  "ReferenceRegion": [
+   "chr20:2652733-2652757",
+   "chr20:2652757-2652775"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "NOP56",
+   "NOP56_CGCCTG"
+  ]
+ },
+ {
+  "LocusId": "NOTCH2NLA",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr1:146228800-146228821",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "NOTCH2NLC",
+  "LocusStructure": "(GGC)*",
+  "ReferenceRegion": "chr1:149390802-149390841",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PABPN1",
+  "LocusStructure": "(GCG)*",
+  "ReferenceRegion": "chr14:23321472-23321490",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PABPN1__14-23321472-23321503-GCG",
+  "LocusStructure": "(GCG)*",
+  "ReferenceRegion": "chr14:23321472-23321503",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PHOX2B",
+  "LocusStructure": "(GCN)*",
+  "ReferenceRegion": "chr4:41745972-41746032",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PPP2R2B",
+  "LocusStructure": "(GCT)*",
+  "ReferenceRegion": "chr5:146878727-146878757",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PRDM12",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr9:130681606-130681639",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PRE-MIR7-2",
+  "LocusStructure": "(TTTG)*",
+  "ReferenceRegion": "chr15:88569433-88569449",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PRNP",
+  "LocusStructure": "(CCTCAGGGCGGTGGTGGCTGGGGGCAG)*(CCTCATGGTGGTGGCTGGGGGCAG)*",
+  "ReferenceRegion": [
+   "chr20:4699370-4699397",
+   "chr20:4699397-4699493"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "PRNP_CCTCAGGGCGGTGGTGGCTGGGGGCAG",
+   "PRNP"
+  ]
+ },
+ {
+  "LocusId": "RAI1",
+  "LocusStructure": "(TTTTA)*",
+  "ReferenceRegion": "chr17:17808358-17808460",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RAI1__17-17808416-17808460-TTTTA",
+  "LocusStructure": "(TTTTA)*",
+  "ReferenceRegion": "chr17:17808416-17808460",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RAPGEF2",
+  "LocusStructure": "(TTTTA)*",
+  "ReferenceRegion": "chr4:159342526-159342616",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RFC1",
+  "LocusStructure": "(AARRG)*",
+  "ReferenceRegion": "chr4:39348424-39348479",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RILPL1",
+  "LocusStructure": "(GGC)*",
+  "ReferenceRegion": "chr12:123533720-123533750",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RUNX2",
+  "LocusStructure": "(GCN)*",
+  "ReferenceRegion": "chr6:45422750-45422792",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "RUNX2__6-45422750-45422801-GCN",
+  "LocusStructure": "(GCN)*",
+  "ReferenceRegion": "chr6:45422750-45422801",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "SAMD12",
+  "LocusStructure": "(AAAAT)*",
+  "ReferenceRegion": "chr8:118366815-118366880",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "SAMD12__8-118366812-118366918-AAAAT",
+  "LocusStructure": "(AAAAT)*",
+  "ReferenceRegion": "chr8:118366812-118366918",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "SOX3",
+  "LocusStructure": "(NGC)*",
+  "ReferenceRegion": "chrX:140504316-140504361",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "STARD7",
+  "LocusStructure": "(AAAAT)*",
+  "ReferenceRegion": "chr2:96197066-96197121",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "TBP",
+  "LocusStructure": "(GCA)*",
+  "ReferenceRegion": "chr6:170561906-170562017",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "TBX1",
+  "LocusStructure": "(GCN)*",
+  "ReferenceRegion": "chr22:19766762-19766807",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "TCF4",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr18:55586155-55586227",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "THAP11",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr16:67842863-67842950",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "TMEM185A",
+  "LocusStructure": "(CGCCGT)*(CGC)*",
+  "ReferenceRegion": [
+   "chrX:149631723-149631735",
+   "chrX:149631735-149631780"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "TMEM185A_CGCCGT",
+   "TMEM185A"
+  ]
+ },
+ {
+  "LocusId": "TNRC6A",
+  "LocusStructure": "(TTTTA)*",
+  "ReferenceRegion": "chr16:24613439-24613529",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "VWA1",
+  "LocusStructure": "(GGCGCGGAGC)*",
+  "ReferenceRegion": "chr1:1435798-1435818",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "XYLT1",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr16:17470907-17470922",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "YEATS2",
+  "LocusStructure": "(TTTTA)*",
+  "ReferenceRegion": "chr3:183712187-183712222",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ZFHX3",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chr16:72787694-72787757",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ZIC2",
+  "LocusStructure": "(GCN)*",
+  "ReferenceRegion": "chr13:99985448-99985493",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ZIC3",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chrX:137566826-137566856",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "ZNF713",
+  "LocusStructure": "(GCG)*",
+  "ReferenceRegion": "chr7:55887600-55887639",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "CA10",
+  "LocusStructure": "(CAG)*",
+  "ReferenceRegion": "chr17:51831667-51831730",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "PTCHD1",
+  "LocusStructure": "(GCC)*",
+  "ReferenceRegion": "chrX:23334787-23334820",
+  "VariantType": "Repeat"
+ },
+ {
+  "LocusId": "DIP2B_CAC",
+  "LocusStructure": "(CAC)*",
+  "ReferenceRegion": "chr12:50600894-50600939",
+  "VariantType": "Repeat"
+ }
+]

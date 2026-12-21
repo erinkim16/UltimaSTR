@@ -1,0 +1,25 @@
+[
+ {
+  "LocusId": "FMR1",
+  "LocusStructure": "(CGG)*",
+  "ReferenceRegion": "chrX:147912050-147912110",
+  "VariantType": "Repeat",
+  "Haploid": true
+ },
+ {
+  "LocusId": "HTT",
+  "LocusStructure": "(CAG)*CAACAG(CCG)*",
+  "ReferenceRegion": [
+   "chr4:3074876-3074933",
+   "chr4:3074939-3074966"
+  ],
+  "VariantType": [
+   "Repeat",
+   "Repeat"
+  ],
+  "VariantId": [
+   "HTT",
+   "HTT_CCG"
+  ]
+ }
+]
