@@ -87,7 +87,7 @@ The tier and spanning rules are judgment calls, documented in each script's docs
 | Input CRAMs | `/project/rrg-shreejoy/ehogan/Vincent_ASD/Vincent_WGS/`; merged CRAMs for 9 re-sequenced people in `/scratch/ehogan/wgs_processing/SNV/results/Vincent_ASD_v2/merged-samples/` | merged: `/scratch/ehogan/wgs_processing/SNV/results/TAY/merged-samples/`; raw runs: `/scratch/ehogan/tay_wgs/raw` |
 | Sex | `/scratch/ehogan/wgs_processing/SNV/results/Vincent_ASD_v2/sample_sex.tsv` | inferred with `infer_sex_crai.py` |
 | People | 42 sequenced, 40 run (see `sample_exclusions.tsv`) | 298 IDs; 91 with merged CRAMs |
-| Status | done (2026-11-16) | sample sheet for the 91 built; genotyper not run yet. The 206 single-run people wait on access to the raw folder |
+| Status | done (2026-11-16) | sample sheet for the 91 merged people built; genotyper not run yet. Raw runs (206 single-run people) and demographics are now readable; their sample sheet is next |
 | Results | `results/Vincent_ASD/`; miniwdl run folders in `runs/Vincent_ASD/` (gitignored) | ID lists and sample sheet in `runs/TAY/` (gitignored) |
 
 Results and run folders are on scratch, which is purged. Copy finished results to
