@@ -15,15 +15,28 @@ and TAY whole-genome cohorts (Tripathy lab).
 | CNV template | EllieHogan/UltimaCNV (structure only, nothing reused directly) |
 
 ### Changes from upstream
-- `str_genotyper.wdl`: reference FASTA and index are plain `File` inputs (no S3 genome resources);
+- `wdl/str_genotyper.wdl`: reference FASTA and index are plain `File` inputs (no S3 genome resources);
   the monitoring script is a `File`; new `parallel_loci` input passed as `--parallel-loci`, with
   `cpu = threads * parallel_loci` (the tool otherwise uses every CPU on the node).
-- `tasks/globals.wdl`: default monitoring script path and container tag for Trillium.
-- `multi_sample_str_genotyper.wdl` (new): scatters the single-sample workflow over a sample sheet
+- `wdl/tasks/globals.wdl`: default monitoring script path and container tag for Trillium.
+- `wdl/multi_sample_str_genotyper.wdl` (new): scatters the single-sample workflow over a sample sheet
   and picks the male or female catalog per person.
-- `make_catalogs.py` (new): builds `<prefix>.female.json`, `<prefix>.male.json` (chrX/chrY loci
+- `scripts/prep/make_catalogs.py` (new): builds `<prefix>.female.json`, `<prefix>.male.json` (chrX/chrY loci
   marked `"Haploid": true`) and `<prefix>.loci.tsv` (thresholds) from a Broad-style catalog.
 - `repeat_units.tsv`: locus, motif and number of repeat units in the hg38 reference, per catalog site.
+
+## Layout
+
+```
+wdl/              ported workflow (str_genotyper.wdl), multi-sample wrapper, tasks/globals.wdl
+scripts/prep/     catalogs, sample sheets, sex inference, collecting outputs
+scripts/analysis/ cohort table, filters, site quality, tiers, read-level checks
+scripts/figures/  figures, HTML viewer, read slices and pileups
+docs/             upstream workflow documentation
+catalogs/         variant catalogs actually used (male/female) + thresholds
+input_templates/  example miniwdl inputs
+sample_exclusions.tsv, repeat_units.tsv, miniwdl.cfg
+```
 
 ## Running it
 
@@ -34,30 +47,30 @@ cache next to the repo.
 git clone https://github.com/erinkim16/UltimaSTR.git $SCRATCH/UltimaSTR && cd $SCRATCH/UltimaSTR
 python3 -m venv wdl-env && source wdl-env/bin/activate && pip install miniwdl
 # references/: copy the hg38 FASTA/.fai/.dict and monitor_1.0.sh here (gitignored, large)
-python3 make_catalogs.py --catalog catalogs/<catalog>.json --prefix catalogs/<prefix>
+python3 scripts/prep/make_catalogs.py --catalog catalogs/<catalog>.json --prefix catalogs/<prefix>
 ```
 
-`miniwdl.cfg` and `tasks/globals.wdl` point at `/scratch/seokim/UltimaSTR`. In your own copy,
+`miniwdl.cfg` and `wdl/tasks/globals.wdl` point at `/scratch/seokim/UltimaSTR`. In your own copy,
 either edit those paths or override them:
 
 ```bash
 export MINIWDL__SINGULARITY__IMAGE_CACHE=$SCRATCH/UltimaSTR/containers
 export MINIWDL__CALL_CACHE__DIR=$SCRATCH/UltimaSTR/wdl_cache
-sed -i "s#/scratch/seokim/UltimaSTR#$SCRATCH/UltimaSTR#" tasks/globals.wdl   # monitor script path
+sed -i "s#/scratch/seokim/UltimaSTR#$SCRATCH/UltimaSTR#" wdl/tasks/globals.wdl   # monitor script path
 ```
 
 Inputs: copy `input_templates/multi_sample_inputs.example.json` and fill in the paths.
 
 Sample sheet: tab-separated, no header, `sample_id  cram  crai  sex(M|F)`.
-- Vincent ASD: `build_vincent_samplesheet.py` (sex from Ellie's `sample_sex.tsv`; skips the
+- Vincent ASD: `scripts/prep/build_vincent_samplesheet.py` (sex from Ellie's `sample_sex.tsv`; skips the
   people listed in `sample_exclusions.tsv`).
-- TAY: `infer_sex_crai.py` (sex from CRAM index bytes; calibrated on Vincent, 41/41 agree with
-  Ellie's labels) then `build_samplesheet.py` (merged CRAM if one exists, else the single run).
+- TAY: `scripts/prep/infer_sex_crai.py` (sex from CRAM index bytes; calibrated on Vincent, 41/41 agree with
+  Ellie's labels) then `scripts/prep/build_samplesheet.py` (merged CRAM if one exists, else the single run).
 
 ```bash
-miniwdl run multi_sample_str_genotyper.wdl -i <inputs>.json --cfg miniwdl.cfg \
+miniwdl run wdl/multi_sample_str_genotyper.wdl -i <inputs>.json --cfg miniwdl.cfg \
   samples_tsv=$PWD/samples.tsv threads=2 parallel_loci=4 --dir runs/<cohort>/
-bash collect_str_outputs.sh runs/<cohort>/_LAST results/<cohort>
+bash scripts/prep/collect_str_outputs.sh runs/<cohort>/_LAST results/<cohort>
 ```
 
 Resources: 2 threads x 4 parallel loci was fastest in testing. The 40-person Vincent run took
@@ -68,6 +81,8 @@ subset catalog instead.
 
 ## Analysis scripts (run in this order)
 
+All in `scripts/analysis/` unless noted; run them from the repo root (default paths are relative to it).
+
 | Step | Script | Output |
 |---|---|---|
 | 1 | `summarize_str.py --results results/<cohort> --loci catalogs/<prefix>.loci.tsv` | `<cohort>_str_calls.tsv`, one row per person x site, flagged against Broad thresholds |
@@ -76,7 +91,7 @@ subset catalog instead.
 | 4 | `cohort_distributions.py` | `cohort_distributions.tsv`: cohort spread of exactly measured alleles |
 | 5 | `tier_leads.py` | `.tiered.tsv`: tier 1-3 by read evidence (rules in the script docstring) |
 | 6 | `read_summary.py` | read-level check of a lead (`--pair SAMPLE:LOCUS`) or a site (`--cohort LOCUS`) |
-| - | `make_viewer.py`, `make_figures.py`, `slice_str.sh`, `make_read_pileup.py` | HTML viewer, figures, read slices for JBrowse |
+| - | `scripts/figures/`: `make_viewer.py`, `make_figures.py`, `make_talk_figures.py`, `slice_str.sh`, `make_read_pileup.py` | HTML viewer, figures, read slices for JBrowse |
 
 The tier and spanning rules are judgment calls, documented in each script's docstring.
 
